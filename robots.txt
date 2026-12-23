@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://polysunyang.github.io/bondedthread/sitemap.xml
 Sitemap: https://polysunyang.github.io/bagclosingthread/sitemap.xml
 Sitemap: https://polysunyang.github.io/polysunthread/sitemap.xml
