@@ -4,3 +4,4 @@ Allow: /
 Sitemap: https://polysunyang.github.io/bondedthread/sitemap.xml
 Sitemap: https://polysunyang.github.io/bagclosingthread/sitemap.xml
 Sitemap: https://polysunyang.github.io/polysunthread/sitemap.xml
+Sitemap: https://polysunyang.github.io/sewingthread/sitemap.xml
